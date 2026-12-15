@@ -1433,8 +1433,8 @@ static void draw_records(void) {
         t[12] = ' ';
         if (r->frames == NO_TIME) { t[13] = 0; }
         else { for (j = 0; j < 3; j++) t[13 + j] = ship_name[r->ship][j]; t[16] = 0; }
-        if (i == 0) txt(2, (u8)(4 + i), t, PAL_HI);
-        else txt(2, (u8)(4 + i), t, PAL_TXT);
+        if (i == 0) txt(2, (u8)(4 + (i << 1)), t, PAL_HI);    /* double-spaced */
+        else txt(2, (u8)(4 + (i << 1)), t, PAL_TXT);
     }
     r = &lap_rec[rtrk];
     t[0] = 'B'; t[1] = 'E'; t[2] = 'S'; t[3] = 'T'; t[4] = ' '; t[5] = 'L';
@@ -1444,8 +1444,8 @@ static void draw_records(void) {
     else { t[n++] = r->init[0]; t[n++] = r->init[1]; t[n++] = r->init[2]; }
     t[n++] = ' ';
     time_str(t + n, r->frames);
-    txtc(11, t, PAL_TXT);
-    txtc(16, "< >: TRACK  B: BACK", PAL_TXT);
+    txtc(14, t, PAL_TXT);
+    txtc(17, "< >: TRACK  B: BACK", PAL_TXT);
 }
 
 /* ---- per-state input ------------------------------------------------- */

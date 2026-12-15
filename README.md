@@ -58,11 +58,10 @@ to the PlayStation anti-gravity racers, not a port, and it uses no data from the
 
 ## Screenshots
 
-<!-- Mednafen F9 snapshots: copy them from ~/.mednafen/snaps/ into screenshots/ -->
-![Title](screenshots/wipeout-0000.png)
-![Hakone Pass](screenshots/wipeout-0001.png)
-![Osaka Bay Night](screenshots/wipeout-0002.png)
-![Sakurajima Ash](screenshots/wipeout-0003.png)
+<table>
+<tr><td align="center"><img src="screenshots/wipeout-0000.png" width="240" alt="Title: attract mode"><br><sub>Title: attract mode</sub></td><td align="center"><img src="screenshots/wipeout-0002.png" width="240" alt="Ship select"><br><sub>Ship select</sub></td><td align="center"><img src="screenshots/wipeout-0005.png" width="240" alt="Track select"><br><sub>Track select</sub></td><td align="center"><img src="screenshots/wipeout-0007.png" width="240" alt="Start lights"><br><sub>Start lights</sub></td></tr>
+<tr><td align="center"><img src="screenshots/wipeout-0011.png" width="240" alt="Hakone Pass"><br><sub>Hakone Pass</sub></td><td align="center"><img src="screenshots/wipeout-0016.png" width="240" alt="Osaka Bay Night"><br><sub>Osaka Bay Night</sub></td><td align="center"><img src="screenshots/wipeout-0015.png" width="240" alt="Osaka tunnel"><br><sub>Osaka tunnel</sub></td><td align="center"><img src="screenshots/wipeout-0018.png" width="240" alt="Sakurajima Ash"><br><sub>Sakurajima Ash</sub></td></tr>
+</table>
 
 ## Building
 
@@ -122,3 +121,9 @@ These are near the top of `src/main.c`.
 - **Records:** kept in RAM only. There are 6 tables (3 tracks forward, 3 reverse), each with a top 5 and a best lap.
 
 The QR hook for sharing your fastest run is stubbed (`qr_show()` in `main.c`).
+
+
+
+## Download
+
+[`release/wipeout.ngp`](release/wipeout.ngp). Play it in Mednafen or another NGPC emulator, or flash it to a cart.
